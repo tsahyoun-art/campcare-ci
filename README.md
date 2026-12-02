@@ -46,3 +46,4 @@ When we add deployment or a database later, values such as `DB_PASSWORD` or `JWT
 ### Screenshots
 
 Screenshots of the green pipeline are in the [`docs`](docs/) folder.
+Last green run: https://github.com/tsahyoun-art/campcare-ci/actions/runs/46963210800
